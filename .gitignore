@@ -1,0 +1,15 @@
+.DS_Store
+# macOS
+macos/.build/
+macos/SubCraft.app/
+macos/*.zip
+macos/*.dmg
+# Android
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/**/*.apk
+*.apk
+*.dmg
